@@ -48,14 +48,14 @@ process; nothing is written into the image.
 
 ## Status
 
-Undetected as of **December 2026** — Fortnite **44.00** (`CL-61084164`).
+Undetected as of **December 2026** — Fortnite **44.00** (`CL-61384392`).
 Tested only on **Linux Mint** with X11; nothing else has been verified.
 
 Offsets are live-verified for this build; see [`docs/OFFSETS.md`](docs/OFFSETS.md).
 
 ## Requirements
 
-- **Linux Mint** — the only system this has been tested on (KDE, X11).
+- **Linux Mint & CachyOS (Recommended)** — the only system this has been tested on (KDE, X11).
   Other distros, desktop environments and Wayland are untested.
 - Fortnite running through Proton / Steam
 - NVIDIA or AMD GPU
