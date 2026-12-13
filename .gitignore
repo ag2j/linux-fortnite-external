@@ -1,0 +1,31 @@
+# build output
+build/
+fncheat
+*.o
+
+# game dumps / SDK releases (large, do not commit)
+++Fortnite+Release-*/
+*Release-*-CL-*/
+
+# runtime configs (generated per user)
+configs/*.cfg
+!configs/.gitkeep
+
+# logs / editor / OS clutter
+*.log
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# never commit credentials
+.env
+.env.*
+*token*
+*tokens*
+*.pem
+*.key
+secrets/
+
+# nested runtime configs
+scripts/configs/*.cfg
